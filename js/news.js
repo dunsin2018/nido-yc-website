@@ -7,16 +7,37 @@
     else {
       // Fetch full bodies so anchored stories can expand in place
       const full = await Promise.all(news.map(n => fetch('data/news-' + n.slug + '.json').then(r => r.json())));
-      listEl.innerHTML = full.map(n => `
-        <article class="news-item" id="${n.slug}">
-          <span class="tag">${n.category}</span>
-          <h3>${n.title}</h3>
-          <span class="date">${fmtDate(n.published_at)}</span>
-          <div class="article-body" style="margin-top:10px;">
-            ${n.body.split('\n\n').map(p => `<p>${p}</p>`).join('')}
+      listEl.innerHTML = full.map((n, i) => {
+        const paras = n.body.split('\n\n');
+        return `
+        <article class="news-card" id="${n.slug}">
+          <div class="news-meta">
+            <span class="tag">${n.category}</span>
+            <span class="date">${fmtDate(n.published_at)}</span>
           </div>
-        </article>`).join('');
-      if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+          <h3>${n.title}</h3>
+          <p class="news-excerpt">${paras[0]}</p>
+          ${paras.length > 1 ? `
+          <div class="news-more" id="more-${n.slug}" hidden>
+            ${paras.slice(1).map(p => `<p>${p}</p>`).join('')}
+          </div>
+          <button class="news-toggle" type="button" aria-expanded="false" aria-controls="more-${n.slug}">Read more</button>` : ''}
+        </article>`;
+      }).join('');
+      listEl.querySelectorAll('.news-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const panel = document.getElementById(btn.getAttribute('aria-controls'));
+          const open = panel.hidden;
+          panel.hidden = !open;
+          btn.setAttribute('aria-expanded', String(open));
+          btn.textContent = open ? 'Show less' : 'Read more';
+        });
+      });
+      if (location.hash) {
+        const target = document.querySelector(location.hash);
+        target?.querySelector('.news-toggle')?.click();
+        target?.scrollIntoView();
+      }
     }
   } catch {
     document.getElementById('news-list').innerHTML = '<p class="intro">Could not load news. Refresh to try again.</p>';
