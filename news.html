@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News &amp; Events — NIDO Youth Council</title>
+  <meta name="description" content="Announcements from the NIDO-YC Secretariat and upcoming Council events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#10361E" />
+  <meta property="og:site_name" content="NIDO Youth Council" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-lagos.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="images/og-lagos.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="news">
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Newsroom</span>
+        <h1>News &amp; Events</h1>
+        <p>Announcements from the Secretariat, and what's coming up across the Council's calendar.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="grid-template-columns: 1.5fr 1fr; align-items:start;">
+          <div>
+            <h2>Announcements</h2>
+            <div id="news-list"><p class="intro">Loading…</p></div>
+          </div>
+          <aside>
+            <h2>Upcoming events</h2>
+            <div id="events-list"><p class="intro">Loading…</p></div>
+
+            <figure class="photo-card"><img src="images/careers-handshake.webp" srcset="images/careers-handshake-800.webp 800w, images/careers-handshake.webp 1600w" sizes="(max-width: 820px) 100vw, 420px" width="1600" height="1067" alt="A young professional shaking hands across a desk" loading="lazy" decoding="async" data-source="stand-in" /></figure>
+            <div class="card" style="margin-top:26px;">
+              <h3>Stay informed</h3>
+              <p>Updates go out after each Assembly meeting.</p>
+              <div id="nl-alert" class="alert" role="alert" style="margin-top:10px;"></div>
+              <form id="nl-form" style="margin-top:12px;">
+                <label for="nl-email">Email address</label>
+                <input id="nl-email" type="email" required placeholder="you@example.com" />
+                <button class="btn btn-green btn-sm" type="submit">Subscribe</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script src="js/news.js"></script>
+</body>
+</html>

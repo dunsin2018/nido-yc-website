@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership — NIDO Youth Council</title>
+  <meta name="description" content="Join NIDO-YC. Full membership is open to Nigerian youth (18–45) in the diaspora; Associate and Honorary membership welcome supporters and distinguished contributors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#10361E" />
+  <meta property="og:site_name" content="NIDO Youth Council" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-lagos.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="images/og-lagos.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="membership">
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Membership</span>
+        <h1>Join the Council</h1>
+        <p>Membership is voluntary and non-discriminatory — regardless of gender, ethnicity, religion, profession, or socio-economic background (Article 6).</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <figure class="photo-wide" style="margin:0 0 34px"><img src="images/membership-community.webp" srcset="images/membership-community-800.webp 800w, images/membership-community.webp 1600w" sizes="(max-width: 820px) 100vw, 1120px" width="1600" height="1067" alt="Young professionals celebrating together with a high-five" loading="lazy" decoding="async" data-source="stand-in" /></figure>
+        <span class="eyebrow">Article 7</span>
+        <h2>Categories of membership</h2>
+        <div class="grid-3">
+          <div class="card">
+            <span class="tag gold">Voting rights</span>
+            <h3>Full Member</h3>
+            <p>Nigerian youth (18–45) in the diaspora, duly registered. Entitled to vote and be voted for. Executive positions require valid legal residency or a temporary permit in your country of residence.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Supporters</span>
+            <h3>Associate Member</h3>
+            <p>Non-Nigerians and partners who support the objectives of the Council. Associate members do not vote or hold elective office.</p>
+          </div>
+          <div class="card">
+            <span class="tag">By recognition</span>
+            <h3>Honorary Member</h3>
+            <p>Individuals recognised for outstanding contributions to the Council or to Nigerian youth development. Honorary members do not vote or hold elective office.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container" style="max-width:760px;">
+        <span class="eyebrow">Apply</span>
+        <h2>Membership application</h2>
+        <p class="intro">Applications are reviewed by the Executive Council on a rolling basis. You'll hear back from the Secretariat by email.</p>
+
+        <div id="apply-alert" class="alert" role="alert"></div>
+
+        <form id="apply-form" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="full_name">Full name <span class="req">*</span></label>
+              <input id="full_name" name="full_name" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="email">Email address <span class="req">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="phone">Phone (with country code)</label>
+              <input id="phone" name="phone" autocomplete="tel" placeholder="+1 …" />
+            </div>
+            <div>
+              <label for="date_of_birth">Date of birth <span class="req">*</span></label>
+              <input id="date_of_birth" name="date_of_birth" type="date" required />
+              <p class="hint">Youth membership covers ages 18–45 (Article 6).</p>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="country_of_residence">Country of residence <span class="req">*</span></label>
+              <input id="country_of_residence" name="country_of_residence" required placeholder="e.g. Canada" />
+            </div>
+            <div>
+              <label for="city">City</label>
+              <input id="city" name="city" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="residency_status">Residency status <span class="req">*</span></label>
+              <select id="residency_status" name="residency_status" required>
+                <option value="">Select…</option>
+                <option value="citizen">Citizen of host country</option>
+                <option value="permanent_resident">Permanent resident</option>
+                <option value="temporary_permit">Temporary permit (study/work)</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="nigerian_connection">Connection to Nigeria <span class="req">*</span></label>
+              <select id="nigerian_connection" name="nigerian_connection" required>
+                <option value="">Select…</option>
+                <option value="citizen">Nigerian citizen</option>
+                <option value="descent">Of Nigerian descent</option>
+                <option value="supporter">Friend / supporter of Nigeria</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="category">Membership category <span class="req">*</span></label>
+            <select id="category" name="category" required>
+              <option value="">Select…</option>
+              <option value="full">Full Member (Nigerian youth, 18–45)</option>
+              <option value="associate">Associate Member</option>
+              <option value="honorary">Honorary Member (by recognition)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="profession">Profession / field of study</label>
+            <input id="profession" name="profession" />
+          </div>
+
+          <div>
+            <label for="motivation">Why do you want to join NIDO-YC?</label>
+            <textarea id="motivation" name="motivation" maxlength="2000" placeholder="A few sentences is fine."></textarea>
+          </div>
+
+          <div class="form-note">
+            By submitting, you accept the Constitution and objectives of the Council and agree to uphold its resolutions (Articles 7–8). Membership applications are approved by the Executive Council.
+          </div>
+
+          <div>
+            <button type="submit" class="btn btn-green" id="apply-btn">Submit application</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="chapters">
+      <div class="container">
+        <span class="eyebrow">Article 10</span>
+        <h2>Start a country branch</h2>
+        <div class="grid-2">
+          <div>
+            <p>A branch of NIDO-YC may be formed in any country — one branch per country. A new branch needs a minimum of <strong>ten (10) members</strong> and must submit to the Global Secretariat the names and addresses of its executive committee officers.</p>
+            <p>Approved branches operate autonomously as complements to the Global body and are formally inaugurated by the Global President.</p>
+          </div>
+          <div class="card">
+            <h3>To apply, send the Secretariat:</h3>
+            <ul class="check-list">
+              <li>Your proposed country and coordinator's details</li>
+              <li>A list of at least ten registered members</li>
+              <li>Names and addresses of the proposed branch executive committee</li>
+            </ul>
+            <p style="margin-top:14px;"><a class="btn btn-green btn-sm" href="contact.html">Write to the Secretariat</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/main.js"></script>
+  <script src="js/membership.js"></script>
+</body>
+</html>
