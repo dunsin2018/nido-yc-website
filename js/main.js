@@ -75,7 +75,7 @@
         <span>© ${new Date().getFullYear()} Nigerians in Diaspora Organization Youth Council (NIDO-YC). All rights reserved.</span>
         <span>Constitution adopted 16 April 2026 · Registered under Incorporated Trustees (CAC) framework</span>
       </div>
-      <div class="footer-credits">Photography: Pavel Danilyuk, Henri Mathieu-Saint-Laurent, Monstera Production, PICHA Stock, Tima Miroshnichenko, and Fawaz Onakoya via <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>, used as stand-ins until chapter photography is published. Full sources in IMAGE_SOURCES.md in the project repository.</div>
+      <div class="footer-credits">Photography via <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>; chapter photography coming soon.</div>
     </div>
   </footer>`;
 
